@@ -1,1 +1,877 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Crepúsculo Web — preparación</title></head><body><main><h1>Crepúsculo Web</h1><p>Entorno neutro de preparación. Sin candidato visual ni comunicaciones reales.</p></main></body></html>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Radio Móvil Crepúsculo — Movilidad y servicios en Cochabamba</title>
+    <meta
+      name="description"
+      content="Servicios de taxi puerta a puerta, aeropuerto, chofer designado, delivery, farmacia, licorería, mensajería, paquetería y gas licuado en Cochabamba, Bolivia."
+    />
+    <meta name="geo.region" content="BO-C" />
+    <meta name="geo.placename" content="Cochabamba, Bolivia" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_BO" />
+    <meta property="og:site_name" content="Radio Móvil Crepúsculo" />
+    <meta
+      property="og:title"
+      content="Radio Móvil Crepúsculo — Movilidad y servicios en Cochabamba"
+    />
+    <meta
+      property="og:description"
+      content="Conoce los nueve servicios confirmados de Radio Móvil Crepúsculo en Cochabamba, Bolivia. Entorno de demostración interactiva sin comunicaciones reales."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Radio Móvil Crepúsculo — Movilidad y servicios en Cochabamba"
+    />
+    <meta
+      name="twitter:description"
+      content="Movilidad urbana, encargos, aeropuerto, chofer designado y gas licuado en Cochabamba, Bolivia."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="assets/identity/derived/rmc-classic-lockup-cropped.svg" />
+    <meta name="theme-color" content="#0e0e10" />
+
+    <!-- Tipografías inspiradas en el maestro clásico R01.5.11 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- Datos estructurados Schema.org únicamente con hechos verificados -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TaxiService",
+        "name": "Radio Móvil Crepúsculo",
+        "areaServed": {
+          "@type": "City",
+          "name": "Cochabamba",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "Bolivia"
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios confirmados",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taxi puerta a puerta" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Delivery" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Licorería" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aeropuerto" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Farmacia" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mensajería" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paquetería" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chofer designado" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gas licuado" } }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <!-- Encabezado de 3 zonas -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-wordmark" href="#inicio">Radio Móvil Crepúsculo</a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+          <a href="#ubicacion">Ubicación</a>
+          <a href="#identidad">Identidad</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-primary-dark header-cta" href="#contacto">Contactar</a>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+            aria-label="Abrir menú de navegación"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menú móvil desplegable -->
+    <div id="mobile-nav-panel" class="mobile-nav-panel" hidden>
+      <nav aria-label="Navegación móvil">
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#identidad">Identidad</a>
+      </nav>
+    </div>
+
+    <main id="contenido-principal">
+      <!-- Hero principal con maestro clásico R01.5.11 -->
+      <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img
+            src="assets/images/cochabamba-dusk-hero.jpg"
+            alt=""
+            width="1408"
+            height="768"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-grid">
+            <div>
+              <p class="hero-kicker">Cochabamba, Bolivia</p>
+              <h1 id="hero-title" class="hero-title">Movilidad y servicios urbanos en el valle</h1>
+              <p class="hero-lead">
+                Radio Móvil Crepúsculo reúne nueve servicios de traslado, encargos y asistencia
+                domiciliaria en una presentación clara y directa. Esta página es una demostración
+                local: no realiza llamadas ni envía mensajes reales.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-gold" href="#contacto">Ir a contacto (demo)</a>
+                <a class="btn-text-link" href="#servicios">Ver los nueve servicios</a>
+              </div>
+            </div>
+
+            <figure class="emblem-stage">
+              <div class="emblem-plate">
+                <img
+                  src="assets/identity/masters/rmc-classic-master-r01.5.11.svg"
+                  alt="Emblema clásico oficial de Radio Móvil Crepúsculo: medallón circular con ondas de radio y tipografía dorada sobre fondo negro"
+                  width="1138"
+                  height="640"
+                />
+              </div>
+              <figcaption class="emblem-caption">
+                <span>Identidad clásica preservada</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Maestro R01.5.11</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="hero-meta-band">
+          <div class="container hero-meta-inner">
+            <div class="hero-meta-facts">
+              <span class="tabular">9 servicios confirmados</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Cochabamba, Bolivia</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Contacto y ubicación en modo demostración</span>
+            </div>
+            <span>Imagen de fondo ilustrativa de referencia · No corresponde a una unidad verificada</span>
+          </div>
+        </div>
+      </section>
+
+      <hr class="horizon-rule" aria-hidden="true" />
+
+      <!-- Sección de servicios -->
+      <section id="servicios" class="section section-ivory" aria-labelledby="servicios-title">
+        <div class="container">
+          <div class="section-header section-header-split">
+            <div>
+              <p class="section-kicker">Catálogo confirmado</p>
+              <h2 id="servicios-title" class="section-title">Nueve servicios para moverte y resolver encargos</h2>
+            </div>
+            <p class="section-intro">
+              Explora cada categoría y prepara tu consulta en el panel de demostración. Las
+              tarifas, horarios, zonas de cobertura y condiciones operativas no se muestran aquí
+              porque deben confirmarse por canales oficiales.
+            </p>
+          </div>
+
+          <!-- Galería ilustrativa editorial (3 placas) -->
+          <div class="editorial-trio" aria-label="Ilustraciones editoriales de referencia">
+            <figure class="editorial-figure">
+              <div class="media-frame">
+                <img
+                  src="assets/images/ilustracion-movilidad.jpg"
+                  alt="Ilustración editorial de un sedán oscuro junto a la acera al anochecer"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback">
+                  <span>Movilidad urbana</span>
+                  <span>Ilustración editorial de referencia</span>
+                </div>
+              </div>
+              <figcaption class="editorial-caption">
+                <strong>Traslados urbanos.</strong> Ilustración editorial de referencia; no es una
+                fotografía verificada de la flota.
+              </figcaption>
+            </figure>
+
+            <figure class="editorial-figure">
+              <div class="media-frame">
+                <img
+                  src="assets/images/ilustracion-aeropuerto.jpg"
+                  alt="Ilustración editorial de equipaje junto a un vehículo al atardecer"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback">
+                  <span>Aeropuerto</span>
+                  <span>Ilustración editorial de referencia</span>
+                </div>
+              </div>
+              <figcaption class="editorial-caption">
+                <strong>Aeropuerto.</strong> Ilustración editorial de referencia; no corresponde a
+                instalaciones ni vehículos verificados.
+              </figcaption>
+            </figure>
+
+            <figure class="editorial-figure">
+              <div class="media-frame">
+                <img
+                  src="assets/images/ilustracion-mensajeria.jpg"
+                  alt="Ilustración editorial de un paquete sellado y una bolsa de papel kraft"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback">
+                  <span>Mensajería y envíos</span>
+                  <span>Ilustración editorial de referencia</span>
+                </div>
+              </div>
+              <figcaption class="editorial-caption">
+                <strong>Encargos y paquetes.</strong> Ilustración editorial de referencia sin marcas
+                comerciales ni empaques oficiales.
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Filtros interactivos -->
+          <div class="filter-bar" role="group" aria-label="Filtrar servicios por categoría">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+              Todos (9)
+            </button>
+            <button type="button" class="filter-btn" data-filter="movilidad" aria-pressed="false">
+              Movilidad (3)
+            </button>
+            <button type="button" class="filter-btn" data-filter="encargos" aria-pressed="false">
+              Encargos y compras (5)
+            </button>
+            <button type="button" class="filter-btn" data-filter="hogar" aria-pressed="false">
+              Hogar (1)
+            </button>
+          </div>
+          <p id="services-filter-status" class="sr-only" aria-live="polite">
+            Mostrando los 9 servicios confirmados.
+          </p>
+
+          <!-- Índice numerado de los 9 servicios confirmados -->
+          <ol class="services-list" id="services-list">
+            <li class="service-item" data-category="movilidad">
+              <span class="service-index" aria-hidden="true">01</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Taxi puerta a puerta</h3>
+                <span class="service-category">Movilidad</span>
+              </div>
+              <p class="service-desc">
+                Traslado urbano de punto a punto dentro de la ciudad según disponibilidad confirmada
+                por atención directa.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Taxi puerta a puerta"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="movilidad">
+              <span class="service-index" aria-hidden="true">02</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Aeropuerto</h3>
+                <span class="service-category">Movilidad</span>
+              </div>
+              <p class="service-desc">
+                Coordinación de viajes hacia y desde el aeropuerto. Condiciones, horarios y tarifas
+                se consultan directamente.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Aeropuerto"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="movilidad">
+              <span class="service-index" aria-hidden="true">03</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Chofer designado</h3>
+                <span class="service-category">Movilidad</span>
+              </div>
+              <p class="service-desc">
+                Servicio pensado para el retorno en vehículo particular. Consulta requisitos y
+                alcance antes de solicitarlo.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Chofer designado"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="encargos">
+              <span class="service-index" aria-hidden="true">04</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Delivery</h3>
+                <span class="service-category">Encargos y compras</span>
+              </div>
+              <p class="service-desc">
+                Entrega de pedidos y compras locales. Los comercios alcanzables y condiciones se
+                confirman al momento de consultar.
+              </p>
+              <div class="service-action-wrap">
+                <button type="button" class="btn btn-outline-light" data-select-service="Delivery">
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="encargos">
+              <span class="service-index" aria-hidden="true">05</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Licorería</h3>
+                <span class="service-category">Encargos y compras</span>
+              </div>
+              <p class="service-desc">
+                Encargo y traslado de productos de licorería sujeto a normativa vigente y
+                confirmación directa del servicio.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Licorería"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="encargos">
+              <span class="service-index" aria-hidden="true">06</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Farmacia</h3>
+                <span class="service-category">Encargos y compras</span>
+              </div>
+              <p class="service-desc">
+                Apoyo para recoger encargos de farmacia según stock del establecimiento y
+                requisitos aplicables.
+              </p>
+              <div class="service-action-wrap">
+                <button type="button" class="btn btn-outline-light" data-select-service="Farmacia">
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="encargos">
+              <span class="service-index" aria-hidden="true">07</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Mensajería</h3>
+                <span class="service-category">Encargos y compras</span>
+              </div>
+              <p class="service-desc">
+                Envío de documentos, sobres y recados entre direcciones de la ciudad con
+                coordinación previa.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Mensajería"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="encargos">
+              <span class="service-index" aria-hidden="true">08</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Paquetería</h3>
+                <span class="service-category">Encargos y compras</span>
+              </div>
+              <p class="service-desc">
+                Traslado de paquetes y bultos. Dimensiones, peso y condiciones de entrega se
+                verifican al consultar.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Paquetería"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+
+            <li class="service-item" data-category="hogar">
+              <span class="service-index" aria-hidden="true">09</span>
+              <div class="service-heading-group">
+                <h3 class="service-name">Gas licuado</h3>
+                <span class="service-category">Hogar</span>
+              </div>
+              <p class="service-desc">
+                Asistencia para entrega de garrafas de gas licuado según disponibilidad, cobertura y
+                condiciones de seguridad confirmadas.
+              </p>
+              <div class="service-action-wrap">
+                <button
+                  type="button"
+                  class="btn btn-outline-light"
+                  data-select-service="Gas licuado"
+                >
+                  Preparar consulta
+                </button>
+              </div>
+            </li>
+          </ol>
+
+          <details class="disclosure">
+            <summary>
+              <span>¿Por qué no aparecen tarifas, horarios ni números telefónicos aquí?</span>
+              <svg class="disclosure-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div class="disclosure-body">
+              <p>
+                Este candidato web utiliza únicamente información confirmada de la marca. Las
+                tarifas, horarios de atención, cobertura exacta, requisitos operativos y líneas de
+                contacto definitivas permanecen pendientes de verificación antes de una eventual
+                publicación. Tampoco incluye pagos, reservas, rastreo en vivo ni aplicaciones
+                futuras.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <hr class="horizon-rule" aria-hidden="true" />
+
+      <!-- Sección de contacto inmediato simulado -->
+      <section id="contacto" class="section section-dark" aria-labelledby="contacto-title">
+        <div class="container">
+          <div class="section-header section-header-split">
+            <div>
+              <p class="section-kicker">Atención directa · Simulación</p>
+              <h2 id="contacto-title" class="section-title">Contacto inmediato sin envíos reales</h2>
+            </div>
+            <p class="section-intro">
+              Prueba cómo se vería iniciar una llamada o preparar un mensaje de WhatsApp desde tu
+              teléfono o computadora. Todos los destinos de esta demostración son inertes.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Controles de contacto demo -->
+            <div class="panel-dark">
+              <h3 class="panel-title">Preparar consulta</h3>
+              <p class="panel-subtitle">
+                Selecciona uno de los nueve servicios y prueba cualquiera de los canales simulados.
+              </p>
+
+              <div class="field-group">
+                <label class="field-label" for="service-select">Servicio de interés</label>
+                <select id="service-select" class="field-control">
+                  <option value="Taxi puerta a puerta">01. Taxi puerta a puerta</option>
+                  <option value="Aeropuerto">02. Aeropuerto</option>
+                  <option value="Chofer designado">03. Chofer designado</option>
+                  <option value="Delivery">04. Delivery</option>
+                  <option value="Licorería">05. Licorería</option>
+                  <option value="Farmacia">06. Farmacia</option>
+                  <option value="Mensajería">07. Mensajería</option>
+                  <option value="Paquetería">08. Paquetería</option>
+                  <option value="Gas licuado">09. Gas licuado</option>
+                </select>
+                <span class="field-hint">
+                  Si ya añadiste una referencia en la sección Ubicación, aparecerá en tu borrador.
+                </span>
+              </div>
+
+              <div class="action-stack action-stack-two">
+                <button type="button" id="demo-call-btn" class="btn btn-gold">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  Simular llamada
+                </button>
+                <button type="button" id="demo-wa-btn" class="btn btn-outline-dark">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+                  </svg>
+                  Simular WhatsApp
+                </button>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="simulate-blocked-toggle" />
+                <span>Simular que el navegador bloquea la apertura externa al pulsar un canal</span>
+              </label>
+
+              <div>
+                <button type="button" id="demo-blocked-btn" class="btn btn-outline-dark">
+                  Probar estado de apertura bloqueada
+                </button>
+              </div>
+
+              <p class="quiet-note">
+                Aviso: los botones no usan enlaces <code>tel:</code> ni <code>wa.me</code> reales.
+                No se realizan llamadas, no se envían mensajes y no se confirma ninguna reserva.
+              </p>
+            </div>
+
+            <!-- Panel de resultado y borrador local -->
+            <div class="panel-dark">
+              <h3 class="panel-title">Resultado local y borrador</h3>
+
+              <div
+                id="contact-status-box"
+                class="status-box"
+                data-tone="neutral"
+                role="status"
+                aria-live="polite"
+              >
+                <svg
+                  id="contact-status-icon"
+                  class="status-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14v.01M11 12h1v4h1" />
+                </svg>
+                <div class="status-body">
+                  <p id="contact-status-title" class="status-title">
+                    Listo para probar los flujos de contacto
+                  </p>
+                  <p id="contact-status-text" class="status-text">
+                    Elige un servicio y pulsa cualquiera de los botones de demostración. Ninguna
+                    acción envía mensajes, realiza llamadas ni registra reservas.
+                  </p>
+                  <p id="contact-status-detail" class="status-detail">
+                    Entorno local · Sin integraciones operativas.
+                  </p>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Borrador generado en tu navegador (no enviado)</span>
+                <pre id="draft-preview" class="draft-preview"></pre>
+              </div>
+
+              <div class="action-stack action-stack-two">
+                <button type="button" id="copy-draft-btn" class="btn btn-outline-dark">
+                  Copiar texto de prueba
+                </button>
+                <a class="btn btn-outline-dark" href="#ubicacion">Añadir referencia manual</a>
+              </div>
+              <p id="copy-feedback" class="quiet-note" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de ubicación voluntaria y alternativa manual -->
+      <section id="ubicacion" class="section section-ivory-alt" aria-labelledby="ubicacion-title">
+        <div class="container">
+          <div class="section-header section-header-split">
+            <div>
+              <p class="section-kicker">Privacidad local</p>
+              <h2 id="ubicacion-title" class="section-title">Ubicación voluntaria o referencia manual</h2>
+            </div>
+            <p class="section-intro">
+              Compartir tu ubicación es siempre opcional. Este sitio no envía ni almacena
+              coordenadas en ningún servidor; todo ocurre únicamente en la memoria de tu navegador.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Flujo manual alternativo -->
+            <div class="panel-light">
+              <h3 class="panel-title">Alternativa manual</h3>
+              <p class="panel-subtitle">
+                Indica una zona o una esquina cercana en Cochabamba para incorporarla a tu borrador
+                local sin activar el GPS.
+              </p>
+
+              <form id="manual-location-form" class="action-stack" novalidate>
+                <div class="field-group">
+                  <label class="field-label" for="manual-zone">Zona de referencia (opcional)</label>
+                  <select id="manual-zone" class="field-control">
+                    <option value="">Selecciona una referencia ilustrativa</option>
+                    <option value="Centro">Centro</option>
+                    <option value="Zona Norte">Zona Norte</option>
+                    <option value="Zona Sur">Zona Sur</option>
+                    <option value="Zona Este">Zona Este</option>
+                    <option value="Zona Oeste">Zona Oeste</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="manual-reference">Calle, esquina o referencia visual</label>
+                  <input
+                    id="manual-reference"
+                    type="text"
+                    class="field-control"
+                    maxlength="140"
+                    placeholder="Ejemplo: avenida y calle perpendicular, color de fachada"
+                  />
+                  <span class="field-hint">
+                    Solo se utiliza dentro de esta pantalla para previsualizar el texto de prueba.
+                  </span>
+                </div>
+
+                <div class="action-stack action-stack-two">
+                  <button type="submit" class="btn btn-primary-dark">Guardar referencia local</button>
+                  <button type="button" id="manual-clear-btn" class="btn btn-outline-light">
+                    Limpiar datos
+                  </button>
+                </div>
+
+                <p id="manual-feedback" class="quiet-note" aria-live="polite"></p>
+              </form>
+            </div>
+
+            <!-- Geolocalización voluntaria y simulador de estados -->
+            <div class="panel-light">
+              <h3 class="panel-title">Prueba de ubicación y estados posibles</h3>
+              <p class="panel-subtitle">
+                Puedes probar la lectura voluntaria del navegador o simular directamente los cinco
+                escenarios previstos.
+              </p>
+
+              <div>
+                <button type="button" id="request-geo-btn" class="btn btn-primary-dark">
+                  Probar ubicación del navegador
+                </button>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Simulador de estados para evaluación</span>
+                <div class="sim-grid" role="group" aria-label="Simular estados de ubicación">
+                  <button type="button" class="sim-btn" data-sim-state="success" aria-pressed="false">
+                    Éxito
+                  </button>
+                  <button type="button" class="sim-btn" data-sim-state="denied" aria-pressed="false">
+                    Denegado
+                  </button>
+                  <button type="button" class="sim-btn" data-sim-state="timeout" aria-pressed="false">
+                    Tiempo agotado
+                  </button>
+                  <button type="button" class="sim-btn" data-sim-state="unavailable" aria-pressed="false">
+                    No disponible
+                  </button>
+                  <button type="button" class="sim-btn" data-sim-state="blocked" aria-pressed="false">
+                    Enlace bloqueado
+                  </button>
+                </div>
+              </div>
+
+              <div
+                id="location-status-box"
+                class="status-box"
+                data-tone="neutral"
+                role="status"
+                aria-live="polite"
+              >
+                <svg
+                  id="location-status-icon"
+                  class="status-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14v.01M11 12h1v4h1" />
+                </svg>
+                <div class="status-body">
+                  <p id="location-status-title" class="status-title">Sin ubicación seleccionada</p>
+                  <p id="location-status-text" class="status-text">
+                    Puedes intentar una lectura voluntaria en tu navegador, simular cualquiera de
+                    los cinco estados o escribir una referencia manual.
+                  </p>
+                  <p id="location-status-detail" class="status-detail">
+                    Ninguna coordenada se almacena ni se transmite a servidores.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <button type="button" id="focus-manual-btn" class="btn btn-outline-light">
+                  Ir a referencia manual
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="horizon-rule" aria-hidden="true" />
+
+      <!-- Sección de identidad clásica -->
+      <section id="identidad" class="section section-dark" aria-labelledby="identidad-title">
+        <div class="container">
+          <div class="identity-layout">
+            <div>
+              <div class="identity-showcase">
+                <img
+                  src="assets/identity/derived/rmc-classic-lockup-cropped.svg"
+                  alt="Recorte derivado del emblema clásico de Radio Móvil Crepúsculo"
+                  width="1046"
+                  height="472"
+                  loading="lazy"
+                />
+              </div>
+              <p class="quiet-note mt-sm">
+                Derivado recortado en carpeta separada (<code>assets/identity/derived/</code>). El
+                maestro original permanece intacto byte a byte en
+                <code>assets/identity/masters/</code>.
+              </p>
+            </div>
+
+            <div>
+              <p class="section-kicker">Dirección visual</p>
+              <h2 id="identidad-title" class="section-title">Un sistema nacido del emblema clásico</h2>
+              <p class="section-intro mt-md">
+                En lugar de superponer el logotipo sobre una plantilla genérica, el diseño extrae
+                su carácter directamente del maestro R01.5.11: equilibrio entre claridad diurna y
+                contraste de anochecer, acentos metálicos cálidos y una lectura tipográfica clásica.
+              </p>
+
+              <div class="palette-row" aria-label="Paleta derivada del maestro R01.5.11">
+                <div class="swatch">
+                  <div class="swatch-chip swatch-obsidian"></div>
+                  <span class="swatch-name">Obsidiana</span>
+                  <span class="swatch-hex">#0E0E10</span>
+                </div>
+                <div class="swatch">
+                  <div class="swatch-chip swatch-gold"></div>
+                  <span class="swatch-name">Oro viejo</span>
+                  <span class="swatch-hex">#F4B93B</span>
+                </div>
+                <div class="swatch">
+                  <div class="swatch-chip swatch-crimson"></div>
+                  <span class="swatch-name">Luz trasera</span>
+                  <span class="swatch-hex">#B5090C</span>
+                </div>
+                <div class="swatch">
+                  <div class="swatch-chip swatch-ivory"></div>
+                  <span class="swatch-name">Marfil valle</span>
+                  <span class="swatch-hex">#F7F4EE</span>
+                </div>
+              </div>
+
+              <ul class="principles-list">
+                <li>
+                  <strong>Tipografía dual:</strong> serif clásica (<em>Playfair Display</em>) en
+                  diálogo con «CREPÚSCULO» y sans geométrica legible (<em>Plus Jakarta Sans</em>) en
+                  eco de «RADIO MÓVIL».
+                </li>
+                <li>
+                  <strong>Geometría compartida:</strong> líneas horizontales de horizonte crepuscular
+                  e índices circulares que recuerdan el medallón y la placa dorada del emblema.
+                </li>
+                <li>
+                  <strong>Identidad única:</strong> únicamente se utiliza la identidad clásica de
+                  Radio Móvil Crepúsculo, sin introducir logotipos alternativos ni funciones futuras.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <img
+            class="footer-logo"
+            src="assets/identity/derived/rmc-classic-lockup-cropped.svg"
+            alt="Radio Móvil Crepúsculo"
+            width="1046"
+            height="472"
+            loading="lazy"
+          />
+          <nav class="footer-nav" aria-label="Navegación del pie de página">
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#identidad">Identidad</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Radio Móvil Crepúsculo · Cochabamba, Bolivia.</p>
+          <p>
+            Candidato independiente P02 en entorno local de demostración. Sin llamadas ni mensajes
+            reales, sin tarifas ni horarios inventados, sin pagos, sin reservas, sin servidor de
+            ubicación y sin despliegue público.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Barra rápida fija solo en móvil (62px < 15% del viewport) -->
+    <nav class="mobile-dock" aria-label="Acceso rápido de contacto en demostración">
+      <button type="button" class="btn btn-gold" data-dock-action="call">Llamar (demo)</button>
+      <button type="button" class="btn btn-outline-dark" data-dock-action="whatsapp">
+        WhatsApp (demo)
+      </button>
+    </nav>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
