@@ -1,0 +1,1 @@
+{"name":"crepusculo-web","version":"0.0.0","private":true,"type":"module","scripts":{"dev":"node server.mjs","start":"node server.mjs","check":"node --check server.mjs","build":"node build.mjs"}}

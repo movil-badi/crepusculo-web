@@ -1,0 +1,6 @@
+# Common creative brief — classic identity
+Spanish commercial website for Radio Móvil Crepúsculo, Cochabamba, Bolivia. Design from scratch, integrating the classic logo into the visual language rather than merely placing it on a generic template. No mandated palette, typography, layout, framework or dark theme. Preserve original SVG and use derivatives where appropriate. Master is not included until verified.
+
+Nine services confirmed by Tensa: taxi puerta a puerta, delivery, licorería, aeropuerto, farmacia, mensajería, paquetería, chofer designado, gas licuado. Conditions, hours, coverage and contact numbers remain unconfirmed. No invented claims, testimonials, prices or future features. Yango is a provisional strategic reference, not a functionality specification.
+
+Mobile-first immediate telephone and WhatsApp access using inert demo destinations, voluntary geolocation with manual alternative, visible errors and simulated success/denial/timeout/unavailability/popup blocking; no server collection of coordinates. No actual messages or calls. Accessible keyboard/focus/contrast/labels/reduced motion; responsive desktop and mobile, local SEO with verified facts only, measured performance. Real photos only if authorized. No booking, payments, backend integrations or second logo. Evaluate independently; do not inspect other candidates before initial design.
