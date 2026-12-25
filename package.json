@@ -1,1 +1,13 @@
-{"name":"crepusculo-web","version":"0.0.0","private":true,"type":"module","scripts":{"dev":"node server.mjs","start":"node server.mjs","check":"node --check server.mjs","build":"node build.mjs"}}
+{
+  "name": "crepusculo-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check build.mjs && node --check assets/p01/app.js",
+    "build": "node build.mjs",
+    "lint": "npm run check"
+  }
+}
